@@ -1,16 +1,15 @@
-## Hi there 👋
+# Mustafa Beren Sağlam 👋
 
-<!--
-**BerenSaglam41/BerenSaglam41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Bilgisayar Mühendisliği öğrencisi · Kocaeli Üniversitesi**
 
-Here are some ideas to get you started:
+Backend, web uygulamaları ve AI geliştirme araçları üzerine çalışıyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Öne çıkan projeler
+
+- [local-first-se-platform](https://github.com/BerenSaglam41/local-first-se-platform) — Birden fazla AI kodlama ajanını yöneten local-first platform.
+- [Server-File](https://github.com/BerenSaglam41/Server-File) — .NET mikroservisleriyle personel ve filo dosyalarını yöneten servis.
+- [nlp-spasm-sunum](https://github.com/BerenSaglam41/nlp-spasm-sunum) — NLP/SPASM üzerine üniversite projesi.
+
+## Teknolojiler
+
+`C#` · `TypeScript` · `JavaScript` · `Python` · `.NET` · `Node.js` · `React` · `Docker`
